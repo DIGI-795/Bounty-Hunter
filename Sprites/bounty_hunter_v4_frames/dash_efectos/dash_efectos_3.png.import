@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhqbv2n287g0h"
-path="res://.godot/imported/run_4.png-e7365c7420e8c254a98ddf9ce7da9ced.ctex"
+uid="uid://dbd0krf5irxkp"
+path="res://.godot/imported/dash_efectos_3.png-73432a5969f7834d57ca5ff9ece4c2dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/bounty_hunter_v4_frames/Run/run_4.png"
-dest_files=["res://.godot/imported/run_4.png-e7365c7420e8c254a98ddf9ce7da9ced.ctex"]
+source_file="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_3.png"
+dest_files=["res://.godot/imported/dash_efectos_3.png-73432a5969f7834d57ca5ff9ece4c2dc.ctex"]
 
 [params]
 

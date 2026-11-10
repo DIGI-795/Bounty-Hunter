@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://52v5hydeoesf"
-path="res://.godot/imported/run_3.png-c09663eb0019ccb180e2c3c5382d598e.ctex"
+uid="uid://dbjgsimjns61v"
+path="res://.godot/imported/hurt_rojo_plano.png-80349c3299f29a7056ee1750cf5a2308.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/bounty_hunter_v4_frames/Run/run_3.png"
-dest_files=["res://.godot/imported/run_3.png-c09663eb0019ccb180e2c3c5382d598e.ctex"]
+source_file="res://Sprites/bounty_hunter_v4_frames/Auch/hurt_rojo_plano.png"
+dest_files=["res://.godot/imported/hurt_rojo_plano.png-80349c3299f29a7056ee1750cf5a2308.ctex"]
 
 [params]
 

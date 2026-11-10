@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dyarpgst5pmvv"]
+
+[ext_resource type="PackedScene" uid="uid://j5u5bc5mlibr" path="res://Escenas/logan_rook.tscn" id="1_g3dr0"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_fpcmb"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_owg2k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_notog"]
+size = Vector2(905.5, 184)
+
+[node name="Juego" type="Node2D" unique_id=1370509947]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2049401724]
+physics_material_override = SubResource("PhysicsMaterial_fpcmb")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1213169587]
+position = Vector2(452.00003, 278)
+scale = Vector2(903.5, 183.5)
+texture = SubResource("PlaceholderTexture2D_owg2k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=392838073]
+position = Vector2(452.25, 278)
+shape = SubResource("RectangleShape2D_notog")
+
+[node name="Logan Rook" parent="." unique_id=1865228088 instance=ExtResource("1_g3dr0")]

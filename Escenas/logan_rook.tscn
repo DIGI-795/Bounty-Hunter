@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://j5u5bc5mlibr"]
+
+[ext_resource type="Script" uid="uid://b0byxempsfycl" path="res://Characterbody.gd" id="1_eluol"]
+[ext_resource type="Texture2D" uid="uid://dijs2uidvtghk" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_0.png" id="2_v3i5q"]
+[ext_resource type="Texture2D" uid="uid://78ci5m5lqmlg" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_1.png" id="3_78msr"]
+[ext_resource type="Texture2D" uid="uid://cfvg3c3f3rwwt" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_2.png" id="4_avqfs"]
+[ext_resource type="Texture2D" uid="uid://vatuqayp6m3w" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_3.png" id="5_xxns6"]
+[ext_resource type="Texture2D" uid="uid://bpkvuomiw34xi" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_0.png" id="6_5t4hs"]
+[ext_resource type="Texture2D" uid="uid://c7inglwvxjs7" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_1.png" id="7_avl5s"]
+[ext_resource type="Texture2D" uid="uid://ck32nvvem87hv" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_2.png" id="8_r5ui6"]
+[ext_resource type="Texture2D" uid="uid://bhu08bqa0p2yk" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_3.png" id="9_lqjkm"]
+[ext_resource type="Texture2D" uid="uid://jfayuyugc4m6" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_0.png" id="10_g8xi3"]
+[ext_resource type="Texture2D" uid="uid://blrpciqmdnejo" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_1.png" id="11_a7sxi"]
+[ext_resource type="Texture2D" uid="uid://cjx3hyelnsog7" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_2.png" id="12_tt2tq"]
+[ext_resource type="Texture2D" uid="uid://dbd0krf5irxkp" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_3.png" id="13_oomby"]
+[ext_resource type="Texture2D" uid="uid://xyymes83n1t" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_4.png" id="14_h1d0y"]
+[ext_resource type="Texture2D" uid="uid://cu8bck3tywem7" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_5.png" id="15_ray5w"]
+[ext_resource type="Texture2D" uid="uid://ibas0xu2ce8o" path="res://Sprites/bounty_hunter_v4_frames/Idle/idle_0.png" id="16_o3c8a"]
+[ext_resource type="Texture2D" uid="uid://gmrg5m0qywjb" path="res://Sprites/bounty_hunter_v4_frames/Idle/idle_1.png" id="17_a2fwl"]
+[ext_resource type="Texture2D" uid="uid://cy80ldyb7gctv" path="res://Sprites/bounty_hunter_v4_frames/Auch/hurt.png" id="18_t51tc"]
+[ext_resource type="Texture2D" uid="uid://ba0e5fyfwld0c" path="res://Sprites/bounty_hunter_v4_frames/Auch/hurt_rojo_tinte.png" id="19_4cgnk"]
+[ext_resource type="Texture2D" uid="uid://dbjgsimjns61v" path="res://Sprites/bounty_hunter_v4_frames/Auch/hurt_rojo_plano.png" id="20_1aa42"]
+[ext_resource type="Texture2D" uid="uid://cjoklpgl66ec8" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_0.png" id="21_dy783"]
+[ext_resource type="Texture2D" uid="uid://be87s0gpnujfr" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_1.png" id="22_rm055"]
+[ext_resource type="Texture2D" uid="uid://lx1pn2777yni" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_2.png" id="23_55yqm"]
+[ext_resource type="Texture2D" uid="uid://b0040d62ffmsh" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_3.png" id="24_rpyl1"]
+[ext_resource type="Texture2D" uid="uid://clmhyv125sda7" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_4.png" id="25_fvceg"]
+[ext_resource type="Texture2D" uid="uid://dhimhmq6c66d4" path="res://Sprites/bounty_hunter_v4_frames/Jump/jump_5.png" id="26_pwiki"]
+[ext_resource type="Texture2D" uid="uid://du65yyqw6val6" path="res://Sprites/bounty_hunter_v4_frames/Throw/throw_0.png" id="27_sus82"]
+[ext_resource type="Texture2D" uid="uid://bwv0wtjls7ing" path="res://Sprites/bounty_hunter_v4_frames/Throw/throw_1.png" id="28_hby48"]
+[ext_resource type="Texture2D" uid="uid://cbgo1y36rgje7" path="res://Sprites/bounty_hunter_v4_frames/Throw/throw_2.png" id="29_jj8m5"]
+[ext_resource type="Texture2D" uid="uid://dtchwmai81e0g" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_0.png" id="30_b8shj"]
+[ext_resource type="Texture2D" uid="uid://bvjh6m6casnbe" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_1.png" id="31_175bg"]
+[ext_resource type="Texture2D" uid="uid://bw6q6j1t0m2jb" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_2.png" id="32_roilu"]
+[ext_resource type="Texture2D" uid="uid://g1l5u53yjp5b" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_3.png" id="33_3mt24"]
+[ext_resource type="Texture2D" uid="uid://c3661mxb2cb0o" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_4.png" id="34_n4cm7"]
+[ext_resource type="Texture2D" uid="uid://dx2jtdoxuxawo" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_5.png" id="35_2r4b5"]
+[ext_resource type="Texture2D" uid="uid://bhiwbnf1gm6tc" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_6.png" id="36_1jofl"]
+[ext_resource type="Texture2D" uid="uid://dfmjnppxlheej" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_7.png" id="37_ib0j7"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fpcmb"]
+radius = 39.0
+height = 102.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fpcmb"]
+animations = [{
+"frames": [{
+"duration": 0.8,
+"texture": ExtResource("2_v3i5q")
+}, {
+"duration": 0.8,
+"texture": ExtResource("3_78msr")
+}, {
+"duration": 0.8,
+"texture": ExtResource("4_avqfs")
+}, {
+"duration": 0.8,
+"texture": ExtResource("5_xxns6")
+}],
+"loop": 1,
+"name": &"Attack1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.51,
+"texture": ExtResource("6_5t4hs")
+}, {
+"duration": 0.51,
+"texture": ExtResource("7_avl5s")
+}, {
+"duration": 0.51,
+"texture": ExtResource("8_r5ui6")
+}, {
+"duration": 0.51,
+"texture": ExtResource("9_lqjkm")
+}],
+"loop": 1,
+"name": &"Axe spin",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.4,
+"texture": ExtResource("10_g8xi3")
+}, {
+"duration": 0.4,
+"texture": ExtResource("11_a7sxi")
+}, {
+"duration": 0.4,
+"texture": ExtResource("12_tt2tq")
+}, {
+"duration": 0.4,
+"texture": ExtResource("13_oomby")
+}, {
+"duration": 0.4,
+"texture": ExtResource("14_h1d0y")
+}, {
+"duration": 0.4,
+"texture": ExtResource("15_ray5w")
+}],
+"loop": 1,
+"name": &"Dash",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_o3c8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_a2fwl")
+}, {
+"duration": 2.0,
+"texture": ExtResource("18_t51tc")
+}, {
+"duration": 0.5,
+"texture": ExtResource("19_4cgnk")
+}, {
+"duration": 0.5,
+"texture": ExtResource("20_1aa42")
+}],
+"loop": 1,
+"name": &"Hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.5,
+"texture": ExtResource("16_o3c8a")
+}, {
+"duration": 2.5,
+"texture": ExtResource("17_a2fwl")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.8,
+"texture": ExtResource("21_dy783")
+}, {
+"duration": 0.8,
+"texture": ExtResource("22_rm055")
+}, {
+"duration": 0.8,
+"texture": ExtResource("23_55yqm")
+}, {
+"duration": 0.8,
+"texture": ExtResource("24_rpyl1")
+}, {
+"duration": 0.8,
+"texture": ExtResource("25_fvceg")
+}, {
+"duration": 0.8,
+"texture": ExtResource("26_pwiki")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.8,
+"texture": ExtResource("27_sus82")
+}, {
+"duration": 0.8,
+"texture": ExtResource("28_hby48")
+}, {
+"duration": 0.8,
+"texture": ExtResource("29_jj8m5")
+}],
+"loop": 1,
+"name": &"Throw",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_b8shj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_175bg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_roilu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_3mt24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_n4cm7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_2r4b5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_1jofl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ib0j7")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 5.0
+}]
+
+[node name="Logan Rook" type="CharacterBody2D" unique_id=1865228088]
+script = ExtResource("1_eluol")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=832404605]
+shape = SubResource("CapsuleShape2D_fpcmb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2142353420]
+modulate = Color(1, 1, 0.96862745, 0.9764706)
+texture_filter = 3
+position = Vector2(1, -6.250002)
+scale = Vector2(2.291667, 2.0267859)
+sprite_frames = SubResource("SpriteFrames_fpcmb")
+animation = &"Idle"
+frame_progress = 0.17817728
