@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c0a7x0l3gkej7"]
+
+[ext_resource type="Texture2D" uid="uid://bpkvuomiw34xi" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_0.png" id="1_ed3of"]
+[ext_resource type="Texture2D" uid="uid://c7inglwvxjs7" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_1.png" id="2_rhasj"]
+[ext_resource type="Texture2D" uid="uid://ck32nvvem87hv" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_2.png" id="3_e5wbg"]
+[ext_resource type="Texture2D" uid="uid://bhu08bqa0p2yk" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_3.png" id="4_3heyw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fpcmb"]
+animations = [{
+"frames": [{
+"duration": 0.51,
+"texture": ExtResource("1_ed3of")
+}, {
+"duration": 0.51,
+"texture": ExtResource("2_rhasj")
+}, {
+"duration": 0.51,
+"texture": ExtResource("3_e5wbg")
+}, {
+"duration": 0.51,
+"texture": ExtResource("4_3heyw")
+}],
+"loop": 1,
+"name": &"Axe spin",
+"speed": 5.0
+}]
+
+[node name="Axe" type="CharacterBody2D" unique_id=1585939853]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1894224280]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=699577094]
+position = Vector2(-1, -1)
+scale = Vector2(1.6875, 1.25)
+sprite_frames = SubResource("SpriteFrames_fpcmb")
+animation = &"Axe spin"
+frame_progress = 0.39488667

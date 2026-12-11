@@ -5,10 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://78ci5m5lqmlg" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_1.png" id="3_78msr"]
 [ext_resource type="Texture2D" uid="uid://cfvg3c3f3rwwt" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_2.png" id="4_avqfs"]
 [ext_resource type="Texture2D" uid="uid://vatuqayp6m3w" path="res://Sprites/bounty_hunter_v4_frames/Attack/attack_3.png" id="5_xxns6"]
-[ext_resource type="Texture2D" uid="uid://bpkvuomiw34xi" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_0.png" id="6_5t4hs"]
-[ext_resource type="Texture2D" uid="uid://c7inglwvxjs7" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_1.png" id="7_avl5s"]
-[ext_resource type="Texture2D" uid="uid://ck32nvvem87hv" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_2.png" id="8_r5ui6"]
-[ext_resource type="Texture2D" uid="uid://bhu08bqa0p2yk" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_3.png" id="9_lqjkm"]
 [ext_resource type="Texture2D" uid="uid://jfayuyugc4m6" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_0.png" id="10_g8xi3"]
 [ext_resource type="Texture2D" uid="uid://blrpciqmdnejo" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_1.png" id="11_a7sxi"]
 [ext_resource type="Texture2D" uid="uid://cjx3hyelnsog7" path="res://Sprites/bounty_hunter_v4_frames/dash_efectos/dash_efectos_2.png" id="12_tt2tq"]
@@ -38,44 +34,26 @@
 [ext_resource type="Texture2D" uid="uid://bhiwbnf1gm6tc" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_6.png" id="36_1jofl"]
 [ext_resource type="Texture2D" uid="uid://dfmjnppxlheej" path="res://Sprites/bounty_hunter_v4_frames/Walk/walk_7.png" id="37_ib0j7"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fpcmb"]
-radius = 39.0
-height = 102.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fpcmb"]
+size = Vector2(69, 91)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fpcmb"]
 animations = [{
 "frames": [{
-"duration": 0.8,
+"duration": 0.5,
 "texture": ExtResource("2_v3i5q")
 }, {
-"duration": 0.8,
+"duration": 0.5,
 "texture": ExtResource("3_78msr")
 }, {
-"duration": 0.8,
+"duration": 0.5,
 "texture": ExtResource("4_avqfs")
 }, {
-"duration": 0.8,
+"duration": 0.5,
 "texture": ExtResource("5_xxns6")
 }],
-"loop": 1,
-"name": &"Attack1",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 0.51,
-"texture": ExtResource("6_5t4hs")
-}, {
-"duration": 0.51,
-"texture": ExtResource("7_avl5s")
-}, {
-"duration": 0.51,
-"texture": ExtResource("8_r5ui6")
-}, {
-"duration": 0.51,
-"texture": ExtResource("9_lqjkm")
-}],
-"loop": 1,
-"name": &"Axe spin",
+"loop": 0,
+"name": &"Attack",
 "speed": 5.0
 }, {
 "frames": [{
@@ -91,13 +69,13 @@ animations = [{
 "duration": 0.4,
 "texture": ExtResource("13_oomby")
 }, {
-"duration": 0.4,
+"duration": 0.2,
 "texture": ExtResource("14_h1d0y")
 }, {
-"duration": 0.4,
+"duration": 0.2,
 "texture": ExtResource("15_ray5w")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Dash",
 "speed": 5.0
 }, {
@@ -130,7 +108,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Idle",
-"speed": 5.0
+"speed": 6.0
 }, {
 "frames": [{
 "duration": 0.8,
@@ -200,16 +178,27 @@ animations = [{
 }]
 
 [node name="Logan Rook" type="CharacterBody2D" unique_id=1865228088]
+position = Vector2(50, 0)
 script = ExtResource("1_eluol")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=832404605]
-shape = SubResource("CapsuleShape2D_fpcmb")
+[node name="Hitbox" type="CollisionShape2D" parent="." unique_id=435813075]
+position = Vector2(-38, -37.5)
+shape = SubResource("RectangleShape2D_fpcmb")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2142353420]
+[node name="animations" type="AnimatedSprite2D" parent="." unique_id=2142353420]
 modulate = Color(1, 1, 0.96862745, 0.9764706)
 texture_filter = 3
-position = Vector2(1, -6.250002)
+position = Vector2(-39, -46.000004)
 scale = Vector2(2.291667, 2.0267859)
 sprite_frames = SubResource("SpriteFrames_fpcmb")
-animation = &"Idle"
-frame_progress = 0.17817728
+animation = &"Dash"
+autoplay = "Idle"
+frame = 3
+frame_progress = 1.0
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1818624551]
+collision_layer = 4
+collision_mask = 0
+
+[connection signal="animation_finished" from="animations" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="animation_finished" from="animations" to="." method="_on_animations_animation_finished"]
