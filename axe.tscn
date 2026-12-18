@@ -5,33 +5,68 @@
 [ext_resource type="Texture2D" uid="uid://ck32nvvem87hv" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_2.png" id="3_e5wbg"]
 [ext_resource type="Texture2D" uid="uid://bhu08bqa0p2yk" path="res://Sprites/bounty_hunter_v4_frames/Axe_spin/axe_spin_3.png" id="4_3heyw"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_fpcmb"]
+[sub_resource type="GDScript" id="GDScript_notog"]
+script/source = "extends Area2D
+
+@export var speed: float = 400.0
+@export var lifetime: float = 1.5
+
+var direction: float = 1.0
+
+@onready var animated_sprite: AnimatedSprite2D = $SPIN
+
+
+func _ready() -> void:
+	animated_sprite.flip_h = direction < 0.0
+	animated_sprite.play(\"Axe_spin\")
+	body_entered.connect(_on_body_entered)
+
+	await get_tree().create_timer(lifetime).timeout
+	queue_free()
+
+
+func _physics_process(delta: float) -> void:
+	position.x += direction * speed * delta
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body.has_method(\"take_damage\"):
+		body.take_damage(1)
+	queue_free()
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_owg2k"]
+size = Vector2(21, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_50p28"]
 animations = [{
 "frames": [{
-"duration": 0.51,
+"duration": 0.5,
 "texture": ExtResource("1_ed3of")
 }, {
-"duration": 0.51,
+"duration": 0.5,
 "texture": ExtResource("2_rhasj")
 }, {
-"duration": 0.51,
+"duration": 0.5,
 "texture": ExtResource("3_e5wbg")
 }, {
-"duration": 0.51,
+"duration": 0.5,
 "texture": ExtResource("4_3heyw")
 }],
 "loop": 1,
-"name": &"Axe spin",
+"name": &"Axe_spin",
 "speed": 5.0
 }]
 
-[node name="Axe" type="CharacterBody2D" unique_id=1585939853]
+[node name="HACHA" type="Area2D" unique_id=194107281]
+script = SubResource("GDScript_notog")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1894224280]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1274700365]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_owg2k")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=699577094]
-position = Vector2(-1, -1)
-scale = Vector2(1.6875, 1.25)
-sprite_frames = SubResource("SpriteFrames_fpcmb")
-animation = &"Axe spin"
-frame_progress = 0.39488667
+[node name="SPIN" type="AnimatedSprite2D" parent="." unique_id=2129422260]
+scale = Vector2(1.1666666, 1.1607143)
+sprite_frames = SubResource("SpriteFrames_50p28")
+animation = &"Axe_spin"
+frame_progress = 0.1251885

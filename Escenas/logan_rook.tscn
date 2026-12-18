@@ -143,7 +143,7 @@ animations = [{
 "duration": 0.8,
 "texture": ExtResource("29_jj8m5")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Throw",
 "speed": 5.0
 }, {
@@ -191,10 +191,8 @@ texture_filter = 3
 position = Vector2(-39, -46.000004)
 scale = Vector2(2.291667, 2.0267859)
 sprite_frames = SubResource("SpriteFrames_fpcmb")
-animation = &"Dash"
+animation = &"Throw"
 autoplay = "Idle"
-frame = 3
-frame_progress = 1.0
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1818624551]
 collision_layer = 4
